@@ -1,0 +1,27 @@
+:root {
+
+  /* Primary Colors */
+
+  --primary: #00BFFF;
+  --primary-light: #38BDF8;
+
+  /* Background */
+
+  --background: #060B16;
+  --surface: #0F172A;
+  --card: #111827;
+
+  /* Text */
+
+  --text: #F8FAFC;
+  --text-secondary: #94A3B8;
+
+  /* Borders */
+
+  --border: rgba(255,255,255,.08);
+
+  /* Radius */
+
+  --radius:16px;
+
+}
