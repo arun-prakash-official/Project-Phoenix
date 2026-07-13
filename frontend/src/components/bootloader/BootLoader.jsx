@@ -1,38 +1,74 @@
 import { useEffect, useState } from "react";
 
-function BootLoader() {
+function BootLoader({ onComplete }) {
+
   const [progress, setProgress] = useState(0);
 
   useEffect(() => {
+
     const interval = setInterval(() => {
+
       setProgress((prev) => {
+
         if (prev >= 100) {
+
           clearInterval(interval);
+
+          setTimeout(() => {
+
+            onComplete();
+
+          }, 600);
+
           return 100;
+
         }
 
         return prev + 1;
+
       });
-    }, 40);
+
+    }, 35);
 
     return () => clearInterval(interval);
-  }, []);
+
+  }, [onComplete]);
 
   return (
-    <div className="flex h-screen flex-col items-center justify-center bg-[#060B16] text-white">
+
+    <div className="flex h-screen flex-col items-center justify-center bg-[#060B16]">
+
       <h1 className="mb-6 text-6xl font-bold text-cyan-400">
-        Project Phoenix
+
+        PROJECT PHOENIX
+
       </h1>
 
-      <p className="mb-4 text-xl text-slate-300">
+      <p className="mb-6 text-xl text-slate-400">
+
         Initializing...
+
       </p>
 
-      <p className="text-4xl font-bold">
+      <div className="h-3 w-96 overflow-hidden rounded-full bg-slate-800">
+
+        <div
+          className="h-full bg-cyan-400 transition-all duration-100"
+          style={{ width: `${progress}%` }}
+        />
+
+      </div>
+
+      <p className="mt-5 text-3xl font-bold text-white">
+
         {progress}%
+
       </p>
+
     </div>
+
   );
+
 }
 
 export default BootLoader;
