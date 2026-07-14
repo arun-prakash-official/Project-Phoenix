@@ -1,8 +1,16 @@
 import { useEffect, useState } from "react";
+import bootSteps from "../../data/bootSteps";
 
 function BootLoader({ onComplete }) {
 
   const [progress, setProgress] = useState(0);
+  
+  const stepIndex = Math.min(
+    Math.floor((progress / 100) * bootSteps.length),
+    bootSteps.length - 1
+  );
+
+  const currentStep = bootSteps[stepIndex];
 
   useEffect(() => {
 
@@ -45,9 +53,7 @@ function BootLoader({ onComplete }) {
       </h1>
 
       <p className="mb-6 text-xl text-slate-400">
-
-        Initializing...
-
+        {currentStep.message}
       </p>
 
       <div className="h-3 w-96 overflow-hidden rounded-full bg-slate-800">
