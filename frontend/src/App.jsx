@@ -1,5 +1,6 @@
 import { useState } from "react";
 import BootLoader from "./components/bootloader/BootLoader";
+import Playground from "./pages/Playground";
 
 function App() {
 
@@ -10,9 +11,8 @@ function App() {
       {loading ? (
         <BootLoader onComplete={() => setLoading(false)} />
       ) : (
-        <h1 className="flex h-screen items-center justify-center bg-slate-950 text-6xl font-bold text-cyan-400">
-          Welcome to Project Phoenix 🚀
-        </h1>
+        
+        <Playground/>
       )}
     </>
   );

@@ -3,6 +3,7 @@ import bootSteps from "../../data/bootSteps";
 import Logo from "./Logo";
 import ProgressBar from "./ProgressBar";
 import StatusText from "./StatusText";
+import AICore from "./AICore";
 
 function BootLoader({ onComplete }) {
 
@@ -30,6 +31,7 @@ function BootLoader({ onComplete }) {
   }, [onComplete]);
   return (
     <div className="flex h-screen flex-col items-center justify-center bg-[#060B16]">
+      <AICore />
       <Logo />
       <StatusText message={currentStep.message} />
       <ProgressBar progress={progress} />
