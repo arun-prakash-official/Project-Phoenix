@@ -1,6 +1,6 @@
 import missionStats from "../../data/missionStats";
 import StatusCard from "./StatusCard";
-import Button from "../ui/Button";
+import EnterSystem from "./EnterSystem";
 
 function MissionControl() {
   return (
@@ -52,14 +52,14 @@ function MissionControl() {
                 CURRENT MISSION
             </h2>
 
-            <p className="mt-5 text-xl text-slate-300">
+            <p className="mt-5 text-2xl italic text-slate-300">
                 Building AI products that solve
                 real-world problems.
             </p>
         </div>
-        <Button variant="primary">
-        ENTER SYSTEM
-        </Button>
+        <div className="mt-10 flex justify-center">
+            <EnterSystem />
+        </div>
 
     </div>
   );

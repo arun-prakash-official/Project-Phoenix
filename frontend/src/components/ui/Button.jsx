@@ -22,6 +22,7 @@ function Button({
       className={`
         px-8
         py-4
+        min-w-55
         rounded-xl
         font-semibold
         transition-all
