@@ -1,6 +1,19 @@
 function StatusCard({ title, value }) {
   return (
-    <div className="rounded-xl border border-cyan-500/30 bg-slate-900 p-5">
+    <div
+    className="
+        rounded-2xl
+        border
+        border-cyan-500/20
+        bg-slate-900/50
+        p-8
+        backdrop-blur-sm
+        transition-all
+        duration-300
+        hover:scale-[1.02]
+        hover:border-cyan-400
+        hover:shadow-2xl
+        hover:shadow-cyan-500/20">
 
       <p className="text-sm text-slate-400">
         {title}
