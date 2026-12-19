@@ -8,6 +8,7 @@ function StatusCard({ title, value }) {
         bg-slate-900/50
         p-8
         backdrop-blur-sm
+        hover:-translate-y-1
         transition-all
         duration-300
         hover:scale-[1.02]

@@ -4,13 +4,15 @@ import EnterSystem from "./EnterSystem";
 
 function MissionControl() {
   return (
-    <div className="
-    min-h-screen
-    bg-slate-950
-    px-10
-    py-20">
+    <div className="min-h-screen bg-slate-950 px-10 pt-24 pb-16">
 
-      <h1 className="mb-10 text-center text-5xl font-bold text-cyan-400">
+      <h1 className="
+        text-center
+        text-5xl
+        md:text-7xl
+        font-black
+        text-cyan-400
+        tracking-wide">
         PHOENIX MISSION CONTROL
       </h1>
       <p className="mt-4 text-center text-xl text-slate-400">
